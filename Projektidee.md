@@ -3,9 +3,9 @@
 ***
 
 Grobes Beispiel eines Posts:
-| Name          | Spiel         | Mode   | Rang |
-| ------------- | ------------- | ------ | ---- |
-| abcde         | Overwatch     | Rank   | 3500 |
-| fghij         | Overwatch     | Casual | N/A  |
+| Name | Spiel | Mode | Rang |
+| --- | --- | ---- | --- |
+| abcde | Overwatch | Rank | 3500 |
+| fghij | Overwatch | Casual | N/A  |
 
 ***
