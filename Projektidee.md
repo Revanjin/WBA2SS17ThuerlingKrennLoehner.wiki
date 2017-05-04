@@ -3,6 +3,7 @@
 ***
 
 Grobes Beispiel eines Posts:
+
 | Name | Spiel | Mode | Rang |
 | --- | --- | ---- | --- |
 | abcde | Overwatch | Rank | 3500 |
