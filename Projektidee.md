@@ -2,12 +2,13 @@
 
 Die Anwendungslogik unseres verteilten Systems könnte dem Client-Nutzer potenzielle Matchmakingpartner auf vergleichbarem Skilllevel anzeigen.
 
+***
 
-Dienstnutzer
+**Dienstnutzer**
 
 Die Website soll verschiedenste Daten wie Namen, Spiele, Rang und Spieltyp verwalten und filtern können, sodass nur relevante Informationen zu der Matchmakingsuche angezeigt werden. Mitglieder der Seite können Einträge verfassen oder auf interessante Beiträge reagieren.
 
-Dienstanbieter
+**Dienstanbieter**
 
 Beiträge werden in einer Datenbank gespeichert.
 Der Dienstanbieter verwaltet die Informationen über Nutzer
@@ -23,4 +24,4 @@ Grobes Beispiel eines Posts:
 
 ***
 
-SRP Analyse
+**SRP Analyse**
