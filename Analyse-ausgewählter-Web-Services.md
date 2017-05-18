@@ -10,7 +10,7 @@
 **Zugrundliegendes Datenmodell:** Schema für Node.js jeweilsdokumentiert (https://developers.google.com/google-apps/calendar/quickstart/nodejs)
 
 
-# **Verwaltung/Funktionaliaet**
+# **Verwaltung/Funktionaltiaet**
 # **Steam Web API**
 **Ziel**: User die nach anderen Spielern suchen, können schneller und einfacher auch über andere Dienste direkt in der App in kontakt tretten (bsp. durch einbindung von steamprofilen,xbox live, psn)
 
