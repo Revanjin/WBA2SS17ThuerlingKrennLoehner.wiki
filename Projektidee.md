@@ -4,17 +4,6 @@ Die Anwendungslogik unseres verteilten Systems könnte dem Client-Nutzer potenzi
 
 ***
 
-**Dienstnutzer**
-
-Die Website soll verschiedenste Daten wie Namen, Spiele, Rang und Spieltyp verwalten und filtern können, sodass nur relevante Informationen zu der Matchmakingsuche angezeigt werden. Mitglieder der Seite können Einträge verfassen oder auf interessante Beiträge reagieren.
-
-**Dienstanbieter**
-
-Beiträge werden in einer Datenbank gespeichert.
-Der Dienstanbieter verwaltet die Informationen über Nutzer
-
-***
-
 Grobes Beispiel eines Posts:
 
 | Name | Spiel | Mode | Rang |
@@ -25,3 +14,33 @@ Grobes Beispiel eines Posts:
 ***
 
 **SRP Analyse**
+Dienstgeber
+
+    Der Dienstgeber stellt die Datenbank für Nutzer zur Verfügung
+	Der Dienstgeber stellt die Datenbank für Posts und speichert diese
+    Der Dienstgeber stellt die Posts zur Verfügung
+    Der Dienstgeber stellt einen Timer für die Posts zur Verfügung (Posts sollten max.24h aktiv sein)
+    Der Dienstgeber verwaltet und bearbeitet Posts
+    Der Dienstgeber verwaltet Spielnamen, Modus und Rang
+    Der Dienstgeber vergleicht Posts um doppelte Posts zu vermeiden
+
+Dienstnutzer
+
+    Der Dienstnutzer filtert Einträge aus der Datenbank, die ihm vom Dienstgeber bereitgestellt werden
+    Der Dienstnutzer benutzt eine ??? API, um dem Benutzer zu zeigen, wie lange ein Post noch offen ist?
+    Der Dienstnutzer entfernt und fügt Posts/Informationen der Datenbank für Posts hinzu
+	Der Dienstnutzer sucht nach bestimmten Spiel/Rang/Modus
+	Der Dienstnutzer hebt mehrere optimierte anzeigen(durch ein Algorythmus) hervor
+    Der Dienstnutzer legt eine „Wunschliste“ mit Gegenständen an, die er ausleihen möchte, aber die zurzeit nicht zur Verfügung stehen
+
+***
+***
+
+**Dienstnutzer**
+
+Die Website soll verschiedenste Daten wie Namen, Spiele, Rang und Spieltyp verwalten und filtern können, sodass nur relevante Informationen zu der Matchmakingsuche angezeigt werden. Mitglieder der Seite können Einträge verfassen oder auf interessante Beiträge reagieren.
+
+**Dienstanbieter**
+
+Beiträge werden in einer Datenbank gespeichert.
+Der Dienstanbieter verwaltet die Informationen über Nutzer
