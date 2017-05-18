@@ -1,7 +1,7 @@
 # **Datenverwaltung**
 # **Kalender**
 # **Google Calendar API**
-**Ziel**: Semi-GlobalerKalender für Termine, Wenn User einen Postveröffentlich wird das Datum automatisch in den Kalander eingetragen.
+**Ziel**: Globaler Kalender für Termine, Wenn User einen Postveröffentlich wird das Datum automatisch in den Kalander eingetragen.
 
 **Bereitstellung folgener Daten:** Alle Host-Spieler die an einem bestimmten Termin spielen wollen.
 
