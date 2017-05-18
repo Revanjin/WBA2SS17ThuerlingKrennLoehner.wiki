@@ -3,6 +3,9 @@
 Die Anwendungslogik unseres verteilten Systems könnte dem Client-Nutzer potenzielle Matchmakingpartner auf vergleichbarem Skilllevel anzeigen.
 
 ***
+BEISPIELSZENARIO
+
+***
 
 Grobes Beispiel eines Posts:
 
