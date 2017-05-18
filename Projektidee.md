@@ -5,6 +5,8 @@ Die Anwendungslogik unseres verteilten Systems könnte dem Client-Nutzer potenzi
 ***
 BEISPIELSZENARIO
 
+Kevin ist gelangweilt. Er spielt tagtäglich Overwatch und hat aufgrund seiner Spätschichten nur morgens Zeit um zu spielen. Keiner seiner Freunde ist um diese Uhrzeit online und deswegen muss er immer alleine spielen. Er braucht eine Möglichkeit mit der er neue Leute kennenlernen kann denen es eventuell genau so ergeht.
+
 ***
 
 Grobes Beispiel eines Posts:
