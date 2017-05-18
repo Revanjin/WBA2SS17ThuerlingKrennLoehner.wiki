@@ -2,6 +2,8 @@
 
 Die Anwendungslogik unseres verteilten Systems könnte dem Client-Nutzer potenzielle Matchmakingpartner auf vergleichbarem Skilllevel anzeigen.
 
+User bekommen den zusätzlichen Dienst zur verfügung gestellt, wenn sie einen Post veröffentlichen, werden die Daten automatisch in einen Kalender eingetragen, andere User die nun nach Partnern suchen können Lobbys nun nach bellibiegen, evtl. Vestehende, Terminen filtern.
+
 ***
 BEISPIELSZENARIO
 
