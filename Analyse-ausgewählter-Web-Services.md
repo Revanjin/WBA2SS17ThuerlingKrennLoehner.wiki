@@ -17,6 +17,6 @@ Es besteht die Möglichkeit dann automatisch den Post Zeitraum in einen Globalen
 
 **Bereitstellung folgener Daten:** Useraccounts von Drittanbietern
 
-**Bereitgestellte Funktionen:** Hostuser haben in ihrenprofilen eine Einbindungungsmöglichkeit ihrer Spieleraccounts auf diversen Platformen(hier nur steam). Leute die interresse an der Lobby haben, können so einfach in Kontakt tretten über andere Platformen.
+**Bereitgestellte Funktionen:** Hosts haben in ihren Profilen eine Einbindungungsmöglichkeit ihrer Spieleraccounts auf diversen Platformen(hier nur steam). Leute die interresse an der Lobby haben, können so einfach in Kontakt treten über andere Platformen.
 
 **Zugrundliegendes Datenmodell:** Schema für HTTP basierte einbindung jeweils Dokumentiert (https://partner.steamgames.com/documentation/webapi)
