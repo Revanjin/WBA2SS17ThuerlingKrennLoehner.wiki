@@ -9,3 +9,17 @@ _(Representational State Transfer)_
 |POST|/register|Registrierung absenden|   |application/json   |
 |GET |/login|Login wird angezeigt|text/html | |
 |POST|/login|Login absenden||application/json|
+|GET|/logout|User wird ausgeloggt||
+|GET|/dashboard|Dashboard wird angezeigt|application/json||
+|GET|/profile|Benutzerprofil wird angezeigt|application/json ||
+|GET|/profile/profilID|Benutzerprofil mit ID XY wird angezeigt|application/json||
+|GET|/profile/edit|Profileinstellungen werden angezeigt|text/html||
+|PUT|/profile/edit|Profildaten werden abgespeichert||application/json|
+|DELETE|/profle/edit|Profildaten werden gelöscht||application/json|
+|GET|/profile/posts|Posts des eigenen Profils werden angezeigt|application/json||
+|GET|/create|Seite um Beiträge zu erstellen wird angezeigt|text/html||
+|POST|/create|Neuer Beitrag wird aufgegeben||application/json|
+|GET|/posts| Liste aller Beiträge wird angezeigt|application/json||
+|GET|/posts/postID| Beitrag mit ID XY wird angezeigt|application/json||
+|PUT|/posts/postID| Besitzer kann Post verändern </br> Betrachter kann auf Post reagieren||application/json|
+|DELETE|/posts/postID| Besitzer kann Post löschen||application/json|
