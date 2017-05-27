@@ -15,6 +15,7 @@ Alternativ existiert also nur der Post und User bekommen die Möglichkeit altern
 
 ***
 
+Für das Proof of concept haben wir dann noch eine Möglichkeit gefunden, dass wir die Möglichkeit auch wirklich haben dann auf die Google Calendar API zuzugreifen. Hierbei einen herzlichen Dank für das Freistellen des Scriptes von Martik Heinzel.
 	 <?
 	/*=============================================================
 	skrGoogleKalenderLesen - Martin Heinzel - 01.05.2012
