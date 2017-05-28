@@ -15,7 +15,9 @@ Im Erfolgsfall wird dem Nutzer eine gefilterte liste die sich zusammenstellt aus
 
 1. Sollten die Such-Kriterien des Users zu eingeschränkt seien, und keine Lobbys verfügbar sind, bekommt der User eine Fehlermeldung. Der User müsste hier selber die Suchkriterien weiter ausbreiten
 
-2.Misserfolge bestehen an der Anbindung von API's von Drittanbietern. Um die Kommunikation zwischen Usern zu vereinfachen sollen durch einbindung von ID's anderer Netzwerke, eine eindeutige Vernetzung von unseren Usern und ihrer Accounts stattfinden. Sollte dies nicht umsetzbar sein. Wird versucht werden Nur Temporäre Accounts zur Verfügung zustellen für jeden Post individuell, diese sollen mit Ablaufen des Posts wieder frei werden. Diese würde die Kommunikation zwichen Usern erschweren. 
+2. Lobbyersteller die kein genaues Datum festlegen tauchen nur in einer Liste der kürzlich eröffneten Lobbys auf
+
+3. Misserfolge bestehen an der Anbindung von API's von Drittanbietern. Um die Kommunikation zwischen Usern zu vereinfachen sollen durch einbindung von ID's anderer Netzwerke, eine eindeutige Vernetzung von unseren Usern und ihrer Accounts stattfinden. Sollte dies nicht umsetzbar sein. Wird versucht werden Nur Temporäre Accounts zur Verfügung zustellen für jeden Post individuell, diese sollen mit Ablaufen des Posts wieder frei werden. Diese würde die Kommunikation zwichen Usern erschweren. 
 
 Alternativ existiert also nur der Post und User bekommen die Möglichkeit alternative ID's individuell hinzuzufügen, ohne prüfung beim Drittanbieter auf Einmaligkeit.
 
