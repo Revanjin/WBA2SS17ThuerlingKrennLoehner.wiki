@@ -52,3 +52,9 @@ Die Website soll verschiedenste Daten wie Namen, Spiele, Rang und Spieltyp verwa
 
 Beiträge werden in einer Datenbank gespeichert.
 Der Dienstanbieter verwaltet die Informationen über Nutzer
+
+Konzeptergänzung:
+
+Wir haben uns dazu entschlossen jetzt nur eine Plattform zu liefern in dem Spieler Posts von anderen Spielern sehen können die ein Beliebiges Spiel spielen möchten.
+Der Nutzer bekommt die möglichkeit mit dem ersteller eines Posts in kontakt zu tretten und sieht vorher schon genauere details, die seinen eigenen Gewohnheiten evtl. Bestmöglich enstprechen.
+Auf Serverebene, werden alle Post gesammelt gezählt Sotiert und identifizierbar für den Nutzer gemacht und Global dargestellt.
