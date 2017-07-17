@@ -1,10 +1,11 @@
-# **Bemerkung** Ich habe es nicht geschafft eine API in das Projekt einzubinden. 
+# **Bemerkung** 
+Ich habe es nicht geschafft eine API in das Projekt einzubinden. 
 Die unten stehenden Web Services sind eine Idee von Dennis Löhner und sind nicht im Quellcode zu finden.
 gez. Christian Krenn
 
-# **Datenverwaltung**
-# **Kalender**
-# **Google Calendar API**
+**Datenverwaltung**
+**Kalender**
+**Google Calendar API**
 **Ziel**: Semi-GlobalerKalender für Termine, Wenn User einen Post veröffentlicht, wird das Datum automatisch in den Kalender eingetragen.
 
 **Bereitstellung folgener Daten:** Alle Hosts die an einem bestimmten Termin spielen wollen.
