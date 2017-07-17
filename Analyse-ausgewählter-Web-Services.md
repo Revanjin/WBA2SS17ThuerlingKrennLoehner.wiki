@@ -1,3 +1,7 @@
+# **Bemerkung** Ich habe es nicht geschafft eine API in das Projekt einzubinden. 
+Die unten stehenden Web Services sind eine Idee von Dennis Löhner und sind nicht im Quellcode zu finden.
+gez. Christian Krenn
+
 # **Datenverwaltung**
 # **Kalender**
 # **Google Calendar API**
