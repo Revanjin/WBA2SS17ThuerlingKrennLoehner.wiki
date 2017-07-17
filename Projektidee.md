@@ -14,7 +14,7 @@ Kevin ist gelangweilt. Er spielt tagtäglich Overwatch und hat aufgrund seiner S
 Grobes Beispiel eines Posts:
 
 | Spiel| Rang| Username|
-| --- | --- | ---- | --- |
+| --- | --- | ---- |
 | Overwatch | 50000 | Felix |
 | Counter Strike| Gold Nova Master | Crasher  |
 
