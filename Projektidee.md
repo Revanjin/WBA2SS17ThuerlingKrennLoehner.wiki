@@ -13,10 +13,10 @@ Kevin ist gelangweilt. Er spielt tagtäglich Overwatch und hat aufgrund seiner S
 
 Grobes Beispiel eines Posts:
 
-| Name | Spiel | Mode | Rang |
+| Spiel| Rang| Username|
 | --- | --- | ---- | --- |
-| abcde | Overwatch | Rank | 3500 |
-| fghij | Overwatch | Casual | N/A  |
+| Overwatch | 50000 | Felix |
+| Counter Strike| Gold Nova Master | Crasher  |
 
 ***
 
@@ -24,37 +24,28 @@ Grobes Beispiel eines Posts:
 
 Dienstgeber
 
-    Der Dienstgeber stellt die Datenbank für Nutzer zur Verfügung
-    Der Dienstgeber stellt die Datenbank für Posts und speichert diese
+    Der Dienstgeber stellt die Datenbank [MongoDB] für Nutzer zur Verfügung
+    Der Dienstgeber stellt die Datenbank [MongoDB] für Posts und speichert diese
+    Der Dienstgeber stellt eine Session zur Verfügung
     Der Dienstgeber stellt die Posts zur Verfügung
-    Der Dienstgeber stellt einen Timer für die Posts zur Verfügung (Posts sollten max.24h aktiv sein)
-    Der Dienstgeber verwaltet und bearbeitet Posts
-    Der Dienstgeber verwaltet Spielnamen, Modus und Rang
-    Der Dienstgeber vergleicht Posts um doppelte Posts zu vermeiden
+    Der Dienstgeber verwaltet, bearbeitet und löscht ggf. Posts
+    Der Dienstgeber verwaltet die Session
 
 Dienstnutzer
 
-    Der Dienstnutzer filtert Einträge aus der Datenbank, die ihm vom Dienstgeber bereitgestellt werden
-    Der Dienstnutzer benutzt eine ??? API, um dem Benutzer zu zeigen, wie lange ein Post noch offen ist?
-    Der Dienstnutzer entfernt und fügt Posts/Informationen der Datenbank für Posts hinzu
-    Der Dienstnutzer sucht nach bestimmten Spiel/Rang/Modus
-    Der Dienstnutzer hebt mehrere optimierte anzeigen(durch ein Algorythmus) hervor
-    Der Dienstnutzer legt eine „Wunschliste“ mit Gegenständen an, die er ausleihen möchte, aber die zurzeit nicht zur Verfügung stehen
+    Der Dienstnutzer entscheidet, ob die Antwort beim Aufruf einer Ressource als HTML oder JSON gesendet werden muss.
+    Der Dienstnutzer prüft ob eine Session aktiv ist.
+    Der Dienstnutzer stellt Posts, die ihm vom Dienstgeber verfügbar gemacht werden, in einer Liste bereit.
+    Der Dienstnutzer entfernt und fügt Posts der Datenbank für Posts hinzu
 
 ***
 ***
 
 **Dienstnutzer**
 
-Die Website soll verschiedenste Daten wie Namen, Spiele, Rang und Spieltyp verwalten und filtern können, sodass nur relevante Informationen zu der Matchmakingsuche angezeigt werden. Mitglieder der Seite können Einträge verfassen oder auf interessante Beiträge reagieren.
+Die Website soll verschiedenste Daten wie Namen, Spiele und Rang verwalten können, sodass relevante Informationen zu der Matchmakingsuche angezeigt werden. Mitglieder der Seite können Einträge verfassen oder interessante Beiträge von anderen Usern finden.
 
 **Dienstanbieter**
 
 Beiträge werden in einer Datenbank gespeichert.
-Der Dienstanbieter verwaltet die Informationen über Nutzer
-
-Konzeptergänzung:
-
-Wir haben uns dazu entschlossen jetzt nur eine Plattform zu liefern in dem Spieler Posts von anderen Spielern sehen können die ein Beliebiges Spiel spielen möchten.
-Der Nutzer bekommt die möglichkeit mit dem ersteller eines Posts in kontakt zu tretten und sieht vorher schon genauere details, die seinen eigenen Gewohnheiten evtl. Bestmöglich enstprechen.
-Auf Serverebene, werden alle Post gesammelt gezählt Sotiert und identifizierbar für den Nutzer gemacht und Global dargestellt.
+Der Dienstanbieter verwaltet die Informationen über Nutzer.
